@@ -463,7 +463,7 @@ def main():
             print(f"       {a}  {b}  →  {g}")
     orphan = [(g, titles[g]) for g in bodies if g not in used]
     if orphan:
-        print(f"[안내] 아무 데이터셋도 보지 않는 상세 {len(orphan)}건:")
+        print(f"[확인] 데이터 리스트에 행이 없어 검색에 안 나오는 자료집 {len(orphan)}건 (2차 리스트 작업 필요):")
         for g, t in orphan:
             print(f"       {g}  {t}")
     if no_guide:

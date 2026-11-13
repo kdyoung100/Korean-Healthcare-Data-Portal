@@ -22,3 +22,6 @@ __pycache__/
 
 # 빌드 로그 (Actions 요약용 임시 파일)
 build.log
+
+# 승인 전 자료 미리보기용 임시 폴더 (newdata.py preview)
+_preview/
